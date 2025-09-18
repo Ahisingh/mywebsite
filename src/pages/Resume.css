@@ -1,0 +1,29 @@
+/* src/pages/Resume.css */
+
+.resume-page {
+    padding: 2rem;
+    background: #0f1117;
+    min-height: 100vh;
+    color: #fff;
+  }
+  
+  .resume-section {
+    margin-top: 3rem;
+    text-align: center;
+  }
+  
+  .resume-subtitle {
+    font-size: 2rem;
+    color: #00eaff;
+    margin-bottom: 1rem;
+  }
+  
+  .resume-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
